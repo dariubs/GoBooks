@@ -1094,6 +1094,17 @@ Another awesome book for learning Web Development in Golang.
 
 -----
 
+### [Machine Learning in Mobile AdTech](https://bgweber.github.io/AdtechBook/)
+
+<a href="https://bgweber.github.io/AdtechBook/"><img src="gobooks/covers/machine-learning-in-mobile-adtech.jpg" width="120px"/></a>
+
+*Last published*: **2026**
+*Authors:* **Ben G Weber**
+
+A free and open-source hands-on guide to machine learning for real-time ad bidding, built around a reference bidder written in Go. The bidder parses OpenRTB requests, scores impressions with models served in the bid path, and responds within the exchange's deadline, running against a simulated ad market you can start on a laptop.
+
+-----
+
 
 ## Resources
 
