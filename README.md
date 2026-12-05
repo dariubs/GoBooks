@@ -1101,7 +1101,7 @@ Another awesome book for learning Web Development in Golang.
 *Last published*: **2026**
 *Authors:* **Ben G Weber**
 
-A hands-on guide to machine learning for real-time ad bidding, built around a reference bidder written in Go. The bidder parses OpenRTB requests, scores impressions with models served in the bid path, and responds within the exchange's deadline, running against a simulated ad market you can start on a laptop.
+A free and open-source hands-on guide to machine learning for real-time ad bidding, built around a reference bidder written in Go. The bidder parses OpenRTB requests, scores impressions with models served in the bid path, and responds within the exchange's deadline, running against a simulated ad market you can start on a laptop.
 
 -----
 
