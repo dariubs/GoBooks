@@ -1109,6 +1109,7 @@ Another awesome book for learning Web Development in Golang.
 ### [Course: Web Development with Google's Go Programming Language](https://www.udemy.com/course/go-programming-language)
 ### [Golangbot.com Articles](https://golangbot.com/)
 ### [Tuxerrante repo on go exercises](https://github.com/tuxerrante/go_exercises)
+### [Domain-Driven Design in Go](https://sklinkert.github.io/go-ddd/)
 
 ## Related Lists
 
